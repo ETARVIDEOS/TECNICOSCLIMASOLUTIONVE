@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Clima Solution Técnicos | Gases Refrigerantes, Wipcool, Total y Cobre en Maracaibo</title>
+    <meta name="description" content="Tienda física de refrigeración para técnicos en Maracaibo y San Francisco, Zulia. Gas refrigerante por kilo desde $18 (R410A, R22, R134a), herramientas Wipcool, Total, tubería de cobre e insumos en Tierra Negra.">
+
+    <link rel="icon" type="image/png" href="./assets/logos/logo-clima-compact.png">
+    <link rel="stylesheet" href="css/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!--
+    ========================================================================
+    META PIXEL PLACEHOLDER (Listo para activar)
+    Al insertar el Meta Pixel aquí, trackLeadConversion() en js/main.js
+    disparará automáticamente fbq('track', 'Lead') al enviar el formulario.
+    ========================================================================
+    -->
+</head>
+<body class="antialiased">
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP (HALO + GLOW + REBOTE -> DIRIGE AL FORMULARIO) -->
+    <a href="#cotizar" class="whatsapp-float js-to-form" aria-label="Consultar stock y precios por WhatsApp">
+        <span class="whatsapp-tooltip">¡Consulta stock aquí!</span>
+        <div class="whatsapp-glow"></div>
+        <div class="whatsapp-halo"></div>
+        <div class="whatsapp-icon-wrapper bounce-effect">
+            <img src="./assets/whatsapp/logo-whatsapp.png" alt="WhatsApp Clima Solution" class="whatsapp-img">
+        </div>
+    </a>
+
+    <!-- HEADER STICKY GLASSMORPHISM -->
+    <header id="main-header" class="header">
+        <div class="container header-container">
+            <a href="#inicio" class="logo-group" aria-label="Clima Solution Inicio">
+                <div class="logo-pill">
+                    <img src="./assets/logos/logo-clima-compact.png" alt="Clima Solution Maracaibo" class="logo-img">
+                </div>
+            </a>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú de navegación">
+                <div class="hamburger"></div>
+            </button>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                    <li><a href="#insumos" class="nav-link">Insumos</a></li>
+                    <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
+                    <li><a href="#proceso" class="nav-link">Cómo Comprar</a></li>
+                    <li><a href="#oferta" class="nav-link">Gases y Stock</a></li>
+                    <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+                    <li><a href="#tienda" class="nav-link">Tienda</a></li>
+                </ul>
+                <div class="nav-cta-mobile">
+                    <a href="#cotizar" class="btn btn-primary btn-full js-to-form">Consultar Stock</a>
+                </div>
+            </nav>
+
+            <div class="header-cta">
+                <a href="#cotizar" class="btn btn-primary btn-glow js-to-form">Consultar Stock</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- FASE 1 AIDA: ATENCIÓN — HERO CINEMATOGRÁFICO PARA TÉCNICOS          -->
+    <!-- =================================================================== -->
+    <section id="inicio" class="hero">
+        <div class="hero-ambient-bg" aria-hidden="true">
+            <video autoplay loop muted playsinline poster="./assets/video/tecnicos-hero-poster.jpg" class="hero-ambient-video">
+                <source src="./assets/video/tecnicos-hero.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+
+        <div class="container hero-grid">
+            <!-- Encabezado Hero (Badge + Titular + Typing) -->
+            <div class="hero-head reveal-up">
+                <div class="badge badge-accent mb-5">
+                    <span class="badge-dot"></span>
+                    Tienda Física para Técnicos • Maracaibo, Edo. Zulia
+                </div>
+
+                <h1 class="hero-title">
+                    ¿Eres técnico en refrigeración?
+                    <span class="text-transparent bg-clip-text gradient-accent">Todo en un solo lugar.</span>
+                </h1>
+
+                <div class="hero-subtitle-wrapper">
+                    <h2 id="typing-text" class="hero-subtitle"></h2>
+                    <span class="typing-cursor" aria-hidden="true"></span>
+                </div>
+            </div>
+
+            <!-- Columna Visual: Video Vertical 9:16 (en móvil visible en el primer pantallazo) -->
+            <div class="hero-visual reveal-right">
+                <div class="hero-video-shell">
+                    <div class="hero-video-topbar">
+                        <span class="video-live-badge">
+                            <span class="live-dot"></span>
+                            TIENDA EN TIERRA NEGRA
+                        </span>
+                        <span class="video-tag-pill">STOCK REAL</span>
+                    </div>
+                    <div class="hero-video-frame">
+                        <video id="hero-showcase-video" autoplay loop muted playsinline poster="./assets/video/tecnicos-hero-poster.jpg" class="hero-showcase-video">
+                            <source src="./assets/video/tecnicos-hero.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="hero-video-bottombar">
+                        <span>Gas Refrigerante / Kg</span>
+                        <strong>Desde US$ 18 • BCV</strong>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cuerpo Hero (Descripción + Chips + CTAs) -->
+            <div class="hero-body reveal-up">
+                <p class="hero-lead">
+                    En <strong>Clima Solution</strong> tenemos stock permanente en Maracaibo para que no pares tu servicio buscando repuestos por toda la ciudad: <strong>gases refrigerantes, Wipcool, Total, tubería de cobre y químicos</strong>.
+                </p>
+
+                <div class="hero-specs-strip">
+                    <div class="spec-chip">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        <span>Gas desde $18/kg</span>
+                    </div>
+                    <div class="spec-chip">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        <span>Wipcool • Total • Cobre</span>
+                    </div>
+                    <div class="spec-chip">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span>Av. 10 Tierra Negra</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <a href="#cotizar" class="btn btn-primary btn-lg btn-glow shake-btn js-to-form">
+                        Consultar Stock y Precios
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left: 8px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="#catalogo" class="btn btn-outline-light btn-lg">
+                        Ver Catálogo en Tienda
+                    </a>
+                </div>
+
+                <div class="hero-trust-note">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Pago en divisas o <strong>Bolívares a tasa BCV</strong> • Retiro inmediato en Maracaibo</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FRANJA DE BENEFICIOS CLAVE PARA TÉCNICOS                            -->
+    <!-- =================================================================== -->
+    <section class="key-metrics-strip bg-white" aria-label="Ventajas principales para técnicos">
+        <div class="container">
+            <div class="metrics-bar reveal-up">
+                <div class="metric-item">
+                    <div class="metric-value">Desde $18</div>
+                    <p class="metric-label">Gas refrigerante por kilo (R410A, R22 y R134a)</p>
+                </div>
+
+                <div class="metric-divider" aria-hidden="true"></div>
+
+                <div class="metric-item">
+                    <div class="metric-value">100%</div>
+                    <p class="metric-label">Stock permanente en tienda física autorizada</p>
+                </div>
+
+                <div class="metric-divider" aria-hidden="true"></div>
+
+                <div class="metric-item">
+                    <div class="metric-value">1 solo lugar</div>
+                    <p class="metric-label">Gases, tubería de cobre, Wipcool, Total y químicos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 2 AIDA: INTERÉS (PARTE 1) — 3 PILARES EN STOCK REAL            -->
+    <!-- =================================================================== -->
+    <section id="insumos" class="section bg-ice">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-label">Sin Perder Tiempo en la Ciudad</div>
+                <h2 class="section-title text-navy">No pares tu trabajo: equípate <span class="text-accent">al instante</span></h2>
+                <p class="text-body max-w-2xl mx-auto mt-4">
+                    Sabemos que cada hora cuenta cuando estás en un servicio en Maracaibo o San Francisco. Aquí tienes todo disponible en mostrador para resolver a la primera.
+                </p>
+            </div>
+
+            <div class="problems-grid mt-12">
+                <!-- Pilar 1: Gases -->
+                <article class="problem-card reveal-up" style="transition-delay: 0.1s;">
+                    <div class="problem-img-wrap">
+                        <img src="./assets/img/gases-por-kilo.jpg" alt="Gas refrigerante por kilo desde 18 dólares R410A R22 R134a en Clima Solution Maracaibo" loading="lazy">
+                    </div>
+                    <div class="problem-body">
+                        <span class="problem-tag-inline">Desde $18 / 1 Kg</span>
+                        <h3 class="problem-title">Gases Refrigerantes por Kilo</h3>
+                        <p class="problem-desc">
+                            Carga exacta por kilo o bombonas de <strong>R410A, R22 y R134a</strong>, además de gas MAPP para soldadura. Pesa exacta y pureza garantizada.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Pilar 2: Herramientas y Cobre -->
+                <article class="problem-card reveal-up" style="transition-delay: 0.2s;">
+                    <div class="problem-img-wrap">
+                        <img src="./assets/img/herramientas-cobre-mostrador.jpg" alt="Herramientas Wipcool, Total, equipos de medición y tubería de cobre en Clima Solution" loading="lazy">
+                    </div>
+                    <div class="problem-body">
+                        <span class="problem-tag-inline">Marcas Profesionales</span>
+                        <h3 class="problem-title">Wipcool, Total y Tubería de Cobre</h3>
+                        <p class="problem-desc">
+                            Equipos de medición profesional, dobladoras 4 en 1, bombas, herramientas eléctricas <strong>Total</strong> y rollos de <strong>tubería de cobre</strong> de alta calidad.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Pilar 3: Químicos e Insumos -->
+                <article class="problem-card reveal-up" style="transition-delay: 0.3s;">
+                    <div class="problem-img-wrap">
+                        <img src="./assets/img/vitrina-quimicos-insumos.jpg" alt="Vitrina de químicos limpiadores, filtros secadores, espuma expansiva y termostatos" loading="lazy">
+                    </div>
+                    <div class="problem-body">
+                        <span class="problem-tag-inline">Insumos Completos</span>
+                        <h3 class="problem-title">Químicos, Filtros y Repuestos</h3>
+                        <p class="problem-desc">
+                            Panel Clean 66, Panel Shine 66, Hidroflush RQ5, espuma expansiva, filtros secadores, cintas, termostatos digitales y accesorios de instalación.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="problems-cta-bar reveal-up mt-12">
+                <div class="pcb-text">
+                    <strong>¿Tienes un servicio hoy en Maracaibo o San Francisco?</strong>
+                    <span>Escríbenos tu lista de materiales y te confirmamos disponibilidad y precios al momento.</span>
+                </div>
+                <a href="#cotizar" class="btn btn-primary btn-glow js-to-form">
+                    Consultar Disponibilidad
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 2 AIDA: INTERÉS (PARTE 2) — ATENCIÓN DIRECTA Y CATÁLOGO REAL   -->
+    <!-- =================================================================== -->
+    <section id="catalogo" class="section bg-white">
+        <div class="container">
+            <div class="grid grid-2 gap-xl align-center">
+                <div class="about-content reveal-left">
+                    <div class="section-label">Aliado del Técnico Zuliano</div>
+                    <h2 class="section-title text-navy">Equípate con <span class="text-primary">respaldo real</span> y asesoría directa</h2>
+                    <p class="text-body mt-4">
+                        En <strong>Clima Solution</strong> entendemos el día a día del técnico en refrigeración. Puedes revisar cada herramienta en persona, verificar el calibre del cobre y retirar tu gas refrigerante sin esperas innecesarias.
+                    </p>
+                    <p class="text-body mt-3">
+                        Atendemos desde trabajos residenciales Split hasta proyectos comerciales e industriales en Maracaibo, San Francisco y todo el Estado Zulia.
+                    </p>
+
+                    <ul class="feature-list mt-8">
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Gases refrigerantes por kilo desde US$ 18:</strong> R410A, R22, R134a y gas MAPP.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Herramientas especializadas:</strong> Wipcool, Total, UNI-T y medición profesional.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Tubería de cobre de excelente calidad</strong> e insumos completos para instalación.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Químicos de mantenimiento profesional:</strong> limpiadores, desincrustantes y flush.</span>
+                        </li>
+                        <li>
+                            <div class="feature-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            </div>
+                            <span><strong>Atención rápida en Tierra Negra:</strong> revisa en persona y paga en divisas o tasa BCV.</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-8">
+                        <a href="#cotizar" class="btn btn-primary btn-lg btn-glow js-to-form">
+                            Pedir Lista y Precios por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="about-visual reveal-right">
+                    <div class="image-glass-card">
+                        <img src="./assets/img/atencion-mostrador.jpg" alt="Atención personalizada a técnicos en el mostrador de Clima Solution Maracaibo" class="about-img about-img-portrait" loading="lazy">
+                        <div class="glass-stats">
+                            <div class="stat-box">
+                                <div class="stat-value-row">
+                                    <span class="stat-unit">$</span><span class="stat-num" data-count="18">0</span>
+                                </div>
+                                <span class="stat-label">Gas / Kilo</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-box">
+                                <div class="stat-value-row">
+                                    <span class="stat-num" data-count="100">0</span><span class="stat-unit">%</span>
+                                </div>
+                                <span class="stat-label">Stock Real</span>
+                            </div>
+                            <div class="stat-divider"></div>
+                            <div class="stat-box">
+                                <div class="stat-value-row">
+                                    <span class="stat-num" data-count="1">0</span>
+                                </div>
+                                <span class="stat-label">Solo Lugar</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Galería de Estanterías y Herramientas Reales -->
+            <div class="kit-showcase-section mt-20">
+                <div class="section-header text-center reveal-up">
+                    <div class="section-label">Inventario Real en Tienda</div>
+                    <h2 class="section-title text-navy">Todo lo que necesitas para tu <span class="text-primary">próximo servicio</span></h2>
+                    <p class="text-body max-w-2xl mx-auto mt-3">
+                        Mira parte del inventario permanente disponible hoy mismo en nuestra tienda de Tierra Negra.
+                    </p>
+                </div>
+
+                <div class="product-gallery-grid mt-10">
+                    <div class="product-photo-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="product-photo-stage">
+                            <img src="./assets/img/estacion-total-tools.jpg" alt="Estación de herramientas TOTAL One-Stop Tools Station en Clima Solution" loading="lazy">
+                        </div>
+                        <div class="product-photo-caption">
+                            <h4>Estación TOTAL Tools</h4>
+                            <p>Destornilladores, llaves, pinzas, rachets, taladros y guantes técnicos.</p>
+                        </div>
+                    </div>
+
+                    <div class="product-photo-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="product-photo-stage">
+                            <img src="./assets/img/herramientas-cobre-mostrador.jpg" alt="Equipos Wipcool, dobladoras de tubo y rollos de tubería de cobre" loading="lazy">
+                        </div>
+                        <div class="product-photo-caption">
+                            <h4>Wipcool &amp; Tubería de Cobre</h4>
+                            <p>Dobladoras, vacuómetros digitales, equipos UNI-T y cobre certificado.</p>
+                        </div>
+                    </div>
+
+                    <div class="product-photo-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="product-photo-stage">
+                            <img src="./assets/img/gases-por-kilo.jpg" alt="Despacho de gas refrigerante R410A, R22 y R134a por kilo" loading="lazy">
+                        </div>
+                        <div class="product-photo-caption">
+                            <h4>Despacho de Gases por Kilo</h4>
+                            <p>R410A, R22 y R134a desde US$ 18 / 1 kg listos para cargar al momento.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4 Tarjetas Dinámicas con Hover Glow -->
+                <div class="services-grid mt-12">
+                    <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+                        </div>
+                        <h3 class="service-title">Gases Refrigerantes</h3>
+                        <p class="service-desc">R410A, R22, R134a por kilo desde $18 o por bombona, más gas MAPP para soldar.</p>
+                    </div>
+
+                    <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                        </div>
+                        <h3 class="service-title">Wipcool y Total</h3>
+                        <p class="service-desc">Herramientas de precisión, dobladoras, equipos de medición y línea industrial Total.</p>
+                    </div>
+
+                    <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+                        </div>
+                        <h3 class="service-title">Tubería de Cobre</h3>
+                        <p class="service-desc">Cobre de excelente calidad, aislantes, conectores y accesorios listos para montar.</p>
+                    </div>
+
+                    <div class="service-card reveal-up" style="transition-delay: 0.4s;">
+                        <div class="service-glow"></div>
+                        <div class="service-icon-box">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6v4l4 10a2 2 0 0 1-1.85 2.75H6.85A2 2 0 0 1 5 17L9 7V3z"/></svg>
+                        </div>
+                        <h3 class="service-title">Químicos e Insumos</h3>
+                        <p class="service-desc">Limpiadores de serpentín, Hidroflush, filtros secadores, espuma expansiva y termostatos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 3 AIDA: DESEO — CÓMO COMPRAR EN 4 PASOS                        -->
+    <!-- =================================================================== -->
+    <section id="proceso" class="section bg-ice">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-label">Rápido y Sin Vueltas</div>
+                <h2 class="section-title text-navy">Así compras tus insumos en minutos</h2>
+                <p class="text-body max-w-2xl mx-auto mt-4">
+                    Pensado para el ritmo real de trabajo de los técnicos en Maracaibo y San Francisco.
+                </p>
+            </div>
+
+            <div class="process-wrapper mt-16">
+                <div class="process-line"></div>
+                <div class="process-steps">
+                    <div class="process-step reveal-up" style="transition-delay: 0.1s;">
+                        <div class="step-node">1</div>
+                        <h4 class="step-title">Déjanos tus Datos</h4>
+                        <p class="step-desc">Escribe tu nombre, WhatsApp y zona en el Zulia en menos de 20 segundos.</p>
+                    </div>
+
+                    <div class="process-step reveal-up" style="transition-delay: 0.2s;">
+                        <div class="step-node">2</div>
+                        <h4 class="step-title">Confirmamos Stock</h4>
+                        <p class="step-desc">Por WhatsApp verificamos al instante precios del día y disponibilidad en mostrador.</p>
+                    </div>
+
+                    <div class="process-step reveal-up" style="transition-delay: 0.3s;">
+                        <div class="step-node">3</div>
+                        <h4 class="step-title">Retiras en Tierra Negra</h4>
+                        <p class="step-desc">Pasas directo por C.C. Kari, Local 4 (Av. 10 entre 67B y 68) sin hacer colas.</p>
+                    </div>
+
+                    <div class="process-step active reveal-up" style="transition-delay: 0.4s;">
+                        <div class="step-node">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <h4 class="step-title text-accent">¡A Facturar!</h4>
+                        <p class="step-desc">Terminas tu instalación o mantenimiento a tiempo con materiales de primera.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 3 AIDA: DESEO — BLOQUE ÚNICO DESTACADO PARA TÉCNICOS           -->
+    <!-- =================================================================== -->
+    <section id="oferta" class="section bg-navy-section">
+        <div class="container">
+            <div class="section-header text-center reveal-up">
+                <div class="section-label">Stock Permanente en Maracaibo</div>
+                <h2 class="section-title text-white">Equípate hoy en <span class="text-accent">Clima Solution</span></h2>
+                <p class="text-light-muted max-w-2xl mx-auto mt-4">
+                    Tu punto de abastecimiento de confianza en Tierra Negra para recargas de gas, cobre, herramientas e insumos.
+                </p>
+            </div>
+
+            <div class="single-offer-wrapper mt-12 reveal-up">
+                <div class="pricing-card pricing-featured single-offer-card">
+                    <div class="featured-ribbon">ATENCIÓN DIRECTA PARA TÉCNICOS EN EL ZULIA</div>
+
+                    <div class="single-offer-grid">
+                        <div class="single-offer-left">
+                            <span class="pricing-eyebrow">Despacho Inmediato • Tierra Negra</span>
+                            <h3 class="pricing-name">Gas Refrigerante por Kilo</h3>
+
+                            <div class="pricing-amount">
+                                <span class="currency">Desde US$</span>
+                                <span class="amount">18</span>
+                                <span class="amount-plus">/ 1 kg</span>
+                            </div>
+                            <p class="pricing-note">Paga en divisas o en <strong>Bolívares a tasa BCV</strong></p>
+
+                            <div class="offer-disclaimer-box">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                                <span><strong>Atención a Técnicos:</strong> Consulta disponibilidad y precios actualizados de gases, cobre, Wipcool y Total directamente por WhatsApp.</span>
+                            </div>
+                        </div>
+
+                        <div class="single-offer-right">
+                            <h4 class="offer-includes-title">¿Qué consigues hoy en tienda?</h4>
+                            <ul class="pricing-list">
+                                <li>Gases <strong>R410A, R22 y R134a</strong> por kilo desde $18 o bombona</li>
+                                <li>Herramientas especializadas <strong>Wipcool</strong> y línea <strong>Total</strong></li>
+                                <li>Equipos de medición profesional (UNI-T, vacuómetros, pinzas)</li>
+                                <li>Tubería de cobre, filtros secadores, gas MAPP y conectores</li>
+                                <li>Químicos limpiadores, espuma expansiva y termostatos</li>
+                                <li>Respaldo de tienda física autorizada en Tierra Negra, Maracaibo</li>
+                            </ul>
+
+                            <a href="#cotizar" class="btn btn-primary btn-lg btn-glow shake-btn btn-full js-to-form">
+                                Consultar Stock por WhatsApp
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left: 8px;"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE INFINITO LOCAL (MARACAIBO Y ESTADO ZULIA) -->
+    <div class="marquee-section" aria-label="Sectores atendidos en Maracaibo y Estado Zulia">
+        <div class="marquee-content">
+            <div class="marquee-track">
+                <span>MARACAIBO</span>
+                <span class="dot">•</span>
+                <span>TIERRA NEGRA</span>
+                <span class="dot">•</span>
+                <span>SAN FRANCISCO</span>
+                <span class="dot">•</span>
+                <span>BELLA VISTA</span>
+                <span class="dot">•</span>
+                <span>EL MILAGRO</span>
+                <span class="dot">•</span>
+                <span>LA LAGO</span>
+                <span class="dot">•</span>
+                <span>5 DE JULIO</span>
+                <span class="dot">•</span>
+                <span>DELICIAS</span>
+                <span class="dot">•</span>
+                <span>LA LIMPIA</span>
+                <span class="dot">•</span>
+                <span>SABANETA</span>
+                <span class="dot">•</span>
+                <span>CABIMAS</span>
+                <span class="dot">•</span>
+                <span>CIUDAD OJEDA</span>
+                <span class="dot">•</span>
+                <span>ESTADO ZULIA</span>
+                <span class="dot">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- CONFIANZA: TIENDA FÍSICA CLIMA SOLUTION EN TIERRA NEGRA             -->
+    <!-- =================================================================== -->
+    <section id="tienda" class="section bg-white">
+        <div class="container">
+            <div class="grid grid-2 gap-xl align-center">
+                <div class="store-visual reveal-left">
+                    <div class="store-photo-main">
+                        <span class="store-verified-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            Local Físico Autorizado
+                        </span>
+                        <img src="./assets/img/local-clima-solution.jpg" alt="Fachada real de Clima Solution en Av. 10 entre calles 67B y 68, Tierra Negra, Maracaibo" loading="lazy">
+                    </div>
+                    <div class="store-photo-inset">
+                        <img src="./assets/img/atencion-mostrador.jpg" alt="Atención a técnicos en mostrador Clima Solution" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="store-content reveal-right">
+                    <div class="section-label">Visítanos en Maracaibo</div>
+                    <h2 class="section-title text-navy">Conoce nuestra tienda física <span class="text-primary">Clima Solution</span></h2>
+                    <p class="text-body mt-4">
+                        Ven a conocer nuestro local en <strong>Tierra Negra</strong>, revisa las herramientas Wipcool y Total en persona, verifica la calidad de nuestros insumos y equípate con el respaldo de una tienda establecida en Maracaibo.
+                    </p>
+                    <p class="text-body mt-3">
+                        Atención rápida y trato directo para técnicos independientes, cuadrillas de mantenimiento y contratistas de refrigeración en todo el Zulia.
+                    </p>
+
+                    <div class="store-details-list mt-6">
+                        <div class="store-detail-item">
+                            <div class="sdi-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Dirección del Local</strong>
+                                <p>Av. 10 entre calles 67B y 68, Centro Comercial Kari, Local 4, Sector Tierra Negra, Maracaibo, Edo. Zulia.</p>
+                            </div>
+                        </div>
+
+                        <div class="store-detail-item">
+                            <div class="sdi-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                            </div>
+                            <div>
+                                <strong>Todo en Refrigeración</strong>
+                                <p>@climasolutionve — Gases, herramientas, cobre, repuestos y asesoría directa.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <a href="#cotizar" class="btn btn-primary btn-glow js-to-form">
+                            Apartar mis Insumos por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bloque Destacado: Estacionamiento Cómodo Frente al Local -->
+            <div class="parking-spotlight mt-16 reveal-up">
+                <div class="parking-grid">
+                    <div class="parking-photo-wrap">
+                        <span class="parking-badge">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
+                            Estacionamiento Propio
+                        </span>
+                        <img src="./assets/img/estacionamiento-local.jpg" alt="Estacionamiento cómodo justo frente al local Clima Solution en Tierra Negra, Maracaibo" loading="lazy">
+                    </div>
+
+                    <div class="parking-content">
+                        <div class="section-label">Comodidad para el Técnico</div>
+                        <h3 class="parking-title">¡Contamos con <span class="text-primary">estacionamiento justo frente al local</span>!</h3>
+                        <p class="text-body mt-3">
+                            Sabemos que cuando andas en camioneta o carro cargado de herramientas, escaleras y bombonas necesitas estacionar cerca y seguro. En <strong>Clima Solution (C.C. Kari, Tierra Negra)</strong> paras frente a la puerta, cargas tus gases y tuberías de cobre en minutos y sigues directo a tu próximo cliente.
+                        </p>
+                        <ul class="parking-highlights mt-4">
+                            <li>Estacionamiento amplio justo frente a la tienda</li>
+                            <li>Carga rápida de bombonas de gas y rollos de cobre</li>
+                            <li>Fácil acceso sobre la Av. 10 entre calles 67B y 68</li>
+                        </ul>
+                        <div class="mt-6">
+                            <a href="#cotizar" class="btn btn-primary btn-glow js-to-form">
+                                Coordinar mi Retiro en Tienda
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- CONFIANZA: RESEÑAS VERIFICADAS DE TÉCNICOS EN GOOGLE (ZULIA)        -->
+    <!-- =================================================================== -->
+    <section id="resenas" class="section bg-ice">
+        <div class="container">
+            <div class="text-center mb-12 reveal-up">
+                <div class="section-label">Técnicos del Zulia nos Recomiendan</div>
+                <h2 class="section-title text-navy">Lo que Dicen los Técnicos de <span class="text-primary">Clima Solution</span></h2>
+                <p class="text-body max-w-2xl mx-auto mt-4">
+                    Opiniones reales de técnicos e instaladores en Maracaibo, San Francisco y el Estado Zulia verificadas en Google.
+                </p>
+            </div>
+
+            <div class="google-reviews-widget reveal-up">
+                <!-- Google Rating Badge -->
+                <div class="gr-badge">
+                    <h3 class="gr-title">EXCELENTE</h3>
+                    <div class="gr-stars" aria-label="5 de 5 estrellas">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="#F5A623"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="gr-count">A base de <strong>25 reseñas</strong></div>
+                    <img src="./assets/resenas/google-logo.svg" alt="Google" class="gr-logo">
+                </div>
+
+                <!-- Slider Controls + Cards -->
+                <div class="gr-slider-outer">
+                    <button class="gr-nav-btn gr-prev" id="gr-prev" aria-label="Reseñas anteriores">‹</button>
+
+                    <div class="gr-slider" id="gr-slider">
+                        <!-- Reseña 1 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-1.png" alt="Rafael González" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Rafael González</strong>
+                                    <span>Hace 2 semanas • Tierra Negra</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Me salvaron un servicio urgente en Bella Vista. Pasé por Tierra Negra, compré 2 kilos de R410A a buen precio y el cobre en menos de 10 minutos. Excelente atención al técnico."</p>
+                        </div>
+
+                        <!-- Reseña 2 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-3.png" alt="Jhonatan Pirela" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Jhonatan Pirela</strong>
+                                    <span>Hace 3 semanas • San Francisco</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Aquí conseguí mi dobladora Wipcool y el taladro Total sin tener que dar vueltas por todo Maracaibo. Se nota que tienen stock real y precios claros a tasa BCV."</p>
+                        </div>
+
+                        <!-- Reseña 3 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-5.png" alt="Eduardo Quintero" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Eduardo Quintero</strong>
+                                    <span>Hace 1 mes • El Milagro</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Lo mejor es que venden gas refrigerante por kilo desde $18 y con peso exacto. Además siempre tienen Panel Clean, filtros secadores y gas MAPP. Mi tienda fija en el Zulia."</p>
+                        </div>
+
+                        <!-- Reseña 4 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-2.png" alt="Katiuska Medina" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Katiuska Medina</strong>
+                                    <span>Hace 2 meses • Delicias</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Manejamos una cuadrilla de mantenimiento de aires comerciales y compramos todos los insumos con Clima Solution. Les escribimos por WhatsApp, tienen todo listo y retiramos rápido en el C.C. Kari."</p>
+                        </div>
+
+                        <!-- Reseña 5 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-4.png" alt="Ángel Chirinos" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Ángel Chirinos</strong>
+                                    <span>Hace 2 meses • La Limpia</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Tubería de cobre de muy buen espesor y herramientas originales Wipcool. El trato en mostrador es súper cordial y conocen bien el ramo de refrigeración."</p>
+                        </div>
+
+                        <!-- Reseña 6 -->
+                        <div class="gr-card">
+                            <div class="gr-card-header">
+                                <img src="./assets/resenas/avatar-6.png" alt="Víctor Urdaneta" class="gr-avatar">
+                                <div class="gr-user-info">
+                                    <strong>Víctor Urdaneta</strong>
+                                    <span>Hace 3 meses • Cabimas</span>
+                                </div>
+                                <img src="./assets/resenas/verified-badge.svg" alt="Google" class="gr-card-google">
+                            </div>
+                            <div class="gr-card-stars">
+                                <span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span><span class="gr-star">★</span>
+                                <span class="gr-verified">✓ Verificado</span>
+                            </div>
+                            <p class="gr-text">"Cada vez que vengo a Maracaibo paso a surtirme en Clima Solution. Tienen desde R22 y R134a hasta vacuómetros y termostatos. 100% recomendados para colegas técnicos."</p>
+                        </div>
+                    </div>
+
+                    <button class="gr-nav-btn gr-next" id="gr-next" aria-label="Siguientes reseñas">›</button>
+                </div>
+
+                <div class="gr-footer">
+                    <img src="./assets/resenas/trustindex-verified.svg" alt="Trustindex" class="ti-logo">
+                    <span>Verificado por: <strong>Trustindex</strong></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER CTA INTERMEDIO -->
+    <section class="cta-banner">
+        <div class="cta-bg-glow"></div>
+        <div class="container text-center relative z-10 reveal-up">
+            <h2 class="cta-banner-title">¿Necesitas gases, cobre o herramientas hoy?</h2>
+            <p class="cta-banner-sub max-w-2xl mx-auto">
+                Déjanos tus datos abajo y te atendemos al tiro por WhatsApp para confirmar stock y reservar tu pedido en <strong>Clima Solution Tierra Negra</strong>.
+            </p>
+            <a href="#cotizar" class="btn btn-primary btn-lg btn-glow shake-btn js-to-form">
+                Consultar Stock y Precios Ahora
+            </a>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FASE 4 AIDA: ACCIÓN — FORMULARIO OBLIGATORIO -> WHATSAPP + FAQ      -->
+    <!-- =================================================================== -->
+    <section id="cotizar" class="section bg-white">
+        <div class="container">
+            <div class="grid grid-2 gap-xl align-start">
+                <!-- COLUMNA 1: FORMULARIO DE CONVERSIÓN -> WHATSAPP -->
+                <div class="form-column reveal-left">
+                    <div class="lead-form-card" id="lead-form-card">
+                        <div class="form-header">
+                            <span class="form-badge">
+                                <span class="live-dot"></span>
+                                Atención Directa a Técnicos por WhatsApp
+                            </span>
+                            <h2 class="form-title">Consulta Stock y Precios</h2>
+                            <p class="form-subtitle">
+                                Completa tu nombre, WhatsApp y sector en el Zulia para conectarte al instante con nuestro mostrador.
+                            </p>
+                            <div class="form-offer-summary">
+                                <strong>Gas Refrigerante desde US$ 18 / 1 kg • Tasa BCV</strong>
+                                <span>Wipcool, Total, tubería de cobre, gases y químicos en Tierra Negra.</span>
+                            </div>
+                        </div>
+
+                        <form id="tecnicos-lead-form" class="lead-form" novalidate>
+                            <!-- Campo Nombre -->
+                            <div class="form-group">
+                                <label for="lead-name" class="form-label">Tu Nombre <span class="req">*</span></label>
+                                <input
+                                    type="text"
+                                    id="lead-name"
+                                    name="name"
+                                    class="form-input"
+                                    placeholder="Ej. Rafael González"
+                                    autocomplete="name"
+                                    required
+                                >
+                                <span class="field-error" id="error-name"></span>
+                            </div>
+
+                            <!-- Campo WhatsApp Venezuela (+58 prellenado) -->
+                            <div class="form-group">
+                                <label for="lead-whatsapp" class="form-label">Tu WhatsApp (Venezuela) <span class="req">*</span></label>
+                                <div class="phone-input-group">
+                                    <span class="phone-prefix" aria-label="Prefijo Venezuela +58">
+                                        <span class="ve-flag" aria-hidden="true">🇻🇪</span>
+                                        +58
+                                    </span>
+                                    <input
+                                        type="tel"
+                                        id="lead-whatsapp"
+                                        name="whatsapp"
+                                        class="form-input phone-input"
+                                        placeholder="414 1234567"
+                                        inputmode="numeric"
+                                        autocomplete="tel-national"
+                                        maxlength="14"
+                                        required
+                                    >
+                                </div>
+                                <span class="field-hint">Ingresa tu número sin el cero inicial (ej. 412, 414, 424, 416, 426 o 422).</span>
+                                <span class="field-error" id="error-whatsapp"></span>
+                            </div>
+
+                            <!-- Campo Localidad -->
+                            <div class="form-group">
+                                <label for="lead-location" class="form-label">Localidad / Sector en el Zulia <span class="req">*</span></label>
+                                <input
+                                    type="text"
+                                    id="lead-location"
+                                    name="location"
+                                    class="form-input"
+                                    placeholder="Ej. Maracaibo (Tierra Negra), San Francisco, Cabimas..."
+                                    list="zulia-locations"
+                                    autocomplete="address-level2"
+                                    required
+                                >
+                                <datalist id="zulia-locations">
+                                    <option value="Maracaibo - Tierra Negra">
+                                    <option value="Maracaibo - Bella Vista">
+                                    <option value="Maracaibo - El Milagro">
+                                    <option value="Maracaibo - La Lago">
+                                    <option value="Maracaibo - 5 de Julio">
+                                    <option value="Maracaibo - Delicias">
+                                    <option value="Maracaibo - La Limpia">
+                                    <option value="Maracaibo - Sabaneta">
+                                    <option value="San Francisco, Zulia">
+                                    <option value="Cabimas, Zulia">
+                                    <option value="Ciudad Ojeda, Zulia">
+                                    <option value="Santa Rita, Zulia">
+                                </datalist>
+                                <span class="field-error" id="error-location"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-whatsapp-submit btn-lg btn-full btn-glow" id="submit-lead-btn">
+                                <img src="./assets/whatsapp/logo-whatsapp.png" alt="" class="btn-wa-icon" aria-hidden="true">
+                                <span>Consultar Stock por WhatsApp</span>
+                            </button>
+
+                            <p class="form-privacy-note">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                Al continuar se abrirá tu WhatsApp con el mensaje listo hacia Clima Solution.
+                            </p>
+                        </form>
+
+                        <!-- Feedback de éxito / enlace de respaldo -->
+                        <div id="form-success-box" class="form-success-box" hidden>
+                            <div class="success-icon">✓</div>
+                            <h3>¡Listo! Abriendo WhatsApp…</h3>
+                            <p>Si WhatsApp no se abrió automáticamente en tu teléfono o PC, presiona el botón de abajo:</p>
+                            <a href="#" id="wa-fallback-link" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full mt-4">
+                                Abrir WhatsApp de Clima Solution
+                            </a>
+                            <button type="button" id="reset-form-btn" class="btn-link-reset mt-3">Editar mis datos</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: PREGUNTAS FRECUENTES + MAPA TIERRA NEGRA -->
+                <div class="faq-map-column reveal-right">
+                    <div class="section-label">Resolviendo Dudas</div>
+                    <h2 class="section-title text-navy mb-6">Preguntas Frecuentes</h2>
+
+                    <div class="accordion">
+                        <div class="accordion-item active">
+                            <button class="accordion-header" type="button">
+                                <span>¿Venden gas refrigerante por kilo?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>¡Sí! Despachamos <strong>gas refrigerante por kilo desde US$ 18 / 1 kg</strong> en <strong>R410A, R22 y R134a</strong>, con peso exacto al momento para que compres justo lo que necesitas para tu servicio.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Qué marcas de herramientas e insumos manejan?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Contamos con stock permanente de herramientas especializadas <strong>Wipcool</strong>, estación completa <strong>Total</strong>, medición profesional (<strong>UNI-T</strong>), tubería de cobre, gas MAPP, filtros secadores, químicos limpiadores y termostatos.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Puedo pagar en Bolívares a tasa BCV?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Sí, recibimos pagos en divisas y en <strong>Bolívares a tasa BCV</strong>. Escríbenos por el formulario para cotizar tu lista de insumos al instante.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Dónde queda exactamente la tienda física?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>Estamos ubicados en la <strong>Av. 10 entre calles 67B y 68, Centro Comercial Kari, Local 4, Sector Tierra Negra, Maracaibo, Edo. Zulia</strong>. Puedes venir a revisar los equipos en persona y retirar de inmediato.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <button class="accordion-header" type="button">
+                                <span>¿Puedo confirmar stock antes de pasar por el local?</span>
+                                <span class="icon">+</span>
+                            </button>
+                            <div class="accordion-content">
+                                <p>¡Claro que sí! Completa el formulario y por WhatsApp te confirmamos disponibilidad y precios en minutos para que solo llegues a retirar y seguir trabajando.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mapa de Google Maps: Sector Tierra Negra, Maracaibo -->
+                    <div class="map-card mt-8">
+                        <div class="map-card-header">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Clima Solution — C.C. Kari, Local 4, Tierra Negra, Maracaibo</span>
+                        </div>
+                        <iframe
+                            title="Ubicación Clima Solution Maracaibo Zulia"
+                            src="https://www.google.com/maps?q=Avenida+10+con+calle+67B+Tierra+Negra+Maracaibo+Zulia+Venezuela&output=embed"
+                            width="100%"
+                            height="230"
+                            style="border:0; display:block;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- FOOTER CORPORATIVO (AZUL OSCURO #164675)                            -->
+    <!-- =================================================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-box mb-4">
+                        <img src="./assets/logos/logo-clima-compact.png" alt="Clima Solution Venezuela" class="footer-logo-img">
+                    </div>
+                    <p class="footer-desc">
+                        <strong>Todo en Refrigeración</strong> para técnicos en Maracaibo, San Francisco y el Estado Zulia. Gases refrigerantes, Wipcool, Total, tubería de cobre e insumos con stock permanente.
+                    </p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#insumos">Gases e Insumos</a></li>
+                        <li><a href="#catalogo">Catálogo en Tienda</a></li>
+                        <li><a href="#oferta">Gas desde $18/kg</a></li>
+                        <li><a href="#resenas">Reseñas de Técnicos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-title">Ubicación y Atención</h4>
+                    <ul class="footer-contact-list">
+                        <li>📍 Av. 10 entre calles 67B y 68, C.C. Kari, Local 4, Tierra Negra, Maracaibo, Edo. Zulia.</li>
+                        <li>📱 Instagram: <strong>@climasolutionve</strong></li>
+                        <li>
+                            <a href="#cotizar" class="footer-cta-link js-to-form">
+                                Consultar Stock por WhatsApp →
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clima Solution Venezuela. Todos los derechos reservados. | Todo en Refrigeración en Maracaibo, Edo. Zulia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
