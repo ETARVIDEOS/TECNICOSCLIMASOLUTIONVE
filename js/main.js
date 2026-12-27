@@ -1,17 +1,35 @@
 document.addEventListener('DOMContentLoaded', () => {
     const WHATSAPP_NUMBER = '584227777050';
 
-    // Hook preparado para conectar Meta Pixel / Analytics
-    window.trackLeadConversion = function trackLeadConversion(leadData) {
+    // Meta Pixel Events: AddToCart (CTAs al formulario / WhatsApp flotante) e InitiateCheckout (envío de formulario)
+    window.trackAddToCart = function trackAddToCart(sourceLabel) {
         if (typeof window.fbq === 'function') {
-            window.fbq('track', 'Lead', {
+            window.fbq('track', 'AddToCart', {
                 content_name: 'Clima Solution Técnicos - Zulia',
                 content_category: 'Insumos y Gases Refrigerantes',
+                content_ids: ['tecnicos-insumos-zulia'],
+                content_type: 'product',
+                value: 18,
+                currency: 'USD',
+                cta_source: sourceLabel || 'cta_formulario'
+            });
+        }
+    };
+
+    window.trackLeadConversion = function trackLeadConversion(leadData) {
+        if (typeof window.fbq === 'function') {
+            window.fbq('track', 'InitiateCheckout', {
+                content_name: 'Clima Solution Técnicos - Zulia',
+                content_category: 'Insumos y Gases Refrigerantes',
+                content_ids: ['tecnicos-insumos-zulia'],
+                content_type: 'product',
+                num_items: 1,
+                value: 18,
                 currency: 'USD'
             });
         }
         if (typeof window.gtag === 'function') {
-            window.gtag('event', 'generate_lead', {
+            window.gtag('event', 'begin_checkout', {
                 event_category: 'tecnicos_landing',
                 event_label: leadData.location
             });
@@ -191,12 +209,17 @@ document.addEventListener('DOMContentLoaded', () => {
     const formSuccessBox = document.getElementById('form-success-box');
     const waFallbackLink = document.getElementById('wa-fallback-link');
     const resetFormBtn = document.getElementById('reset-form-btn');
-    const formButtons = document.querySelectorAll('.js-to-form');
+    const formButtons = document.querySelectorAll('.js-to-form, a[href="#cotizar"]');
 
     formButtons.forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.preventDefault();
             closeMobileMenu();
+
+            const sourceLabel = btn.classList.contains('whatsapp-float')
+                ? 'boton_flotante_whatsapp'
+                : (btn.textContent.trim().replace(/\s+/g, ' ') || 'cta_formulario');
+            window.trackAddToCart(sourceLabel);
 
             if (formSuccessBox && !formSuccessBox.hidden && leadForm) {
                 formSuccessBox.hidden = true;
